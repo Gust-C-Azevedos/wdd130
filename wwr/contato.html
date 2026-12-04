@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Entre em contato com a Corredeiras Radicais para tirar dúvidas, fazer reservas de passeios de rafting ou enviar sugestões. Veja nosso endereço e equipe.">
+    <meta name="author" content="Gustavo Cristiano Azevedo dos Santos">
+    <title>Fale Conosco - Corredeiras Radicais</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="imagens/z-splash.png" alt="Logotipo da Empresa de Rafting" class="logo">
+        <div id="logo">Navegação</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Fale Conosco</h1>
+
+        <!-- 1. Informações da Empresa e Mapa -->
+        <section class="info-empresa">
+            <div class="dados-contato">
+                <h2>Nossa Base de Operações</h2>
+                <p><strong>Endereço:</strong> Estrada das Corredeiras, Km 14 - Vale do Rio Verde, SP</p>
+                <p><strong>Telefone:</strong> (11) 98765-4321 | (11) 3456-7890</p>
+                <p><strong>E-mail:</strong> contato@corredeirasradicais.com.br</p>
+                <p><strong>Horário de Atendimento:</strong> Segunda a Domingo, das 08h às 18h</p>
+            </div>
+
+            <div class="mapa-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197587029927!2d-46.6564943!3d-23.5613496!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+                    width="400" height="250" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Mapa de localização da Corredeiras Radicais">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- 2. Perfil de Pelo Menos 3 Funcionários -->
+        <section class="equipe">
+            <h2>Nossa Equipe</h2>
+            <div class="perfis-funcionarios">
+                <figure>
+                    <img src="imagens/funcionario1.jpg" alt="Foto de Carlos Mendes, Guia Chefe">
+                    <figcaption>Carlos Mendes — Guia Chefe de Corredeiras</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario2.jpg" alt="Foto de Mariana Silva, Coordenadora de Reservas">
+                    <figcaption>Mariana Silva — Coordenadora de Reservas</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario3.jpg" alt="Foto de Rafael Costa, Instrutor de Segurança">
+                    <figcaption>Rafael Costa — Instrutor de Segurança Aquática</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 3. Formulário de Contato -->
+        <section class="formulario-contato">
+            <h2>Envie sua Mensagem</h2>
+            <form action="#" method="post">
+                <div class="campo-form">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+                </div>
+
+                <div class="campo-form">
+                    <label for="email">Endereço de E-mail:</label>
+                    <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+                </div>
+
+                <fieldset class="grupo-radio">
+                    <legend>Finalidade da Mensagem:</legend>
+                    <label for="consulta">
+                        <input type="radio" id="consulta" name="finalidade" value="consulta" required>
+                        Consulta Geral
+                    </label>
+                    <label for="reserva">
+                        <input type="radio" id="reserva" name="finalidade" value="reserva">
+                        Pergunta sobre Reserva
+                    </label>
+                    <label for="sugestao">
+                        <input type="radio" id="sugestao" name="finalidade" value="sugestao">
+                        Sugestão de Site
+                    </label>
+                </fieldset>
+
+                <div class="campo-form">
+                    <label for="mensagem">Sua Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required
+                        placeholder="Escreva aqui os detalhes da sua dúvida ou reserva..."></textarea>
+                </div>
+
+                <div class="campo-checkbox">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Quero receber a newsletter mensal
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem de Contato</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Corredeiras Radicais | Gustavo Cristiano Azevedo dos Santos</p>
+
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.png" alt="Ícone do Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.png" alt="Ícone do LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.png" alt="Ícone do Instagram">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
